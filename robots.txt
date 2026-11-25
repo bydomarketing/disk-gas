@@ -1,4 +1,9 @@
 User-agent: *
 Allow: /
+Disallow: /admin/
+Disallow: /.git/
+Disallow: /.github/
+Disallow: /src/
+Disallow: /node_modules/
 
 Sitemap: https://diskgasdecozinha.com.br/sitemap.xml
