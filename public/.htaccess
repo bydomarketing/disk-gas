@@ -1,18 +1,18 @@
 <IfModule mod_rewrite.c>
   RewriteEngine On
   
-  # Redirect to HTTPS
-  RewriteCond %{HTTPS} off
-  RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+  # Unifica tudo em https://diskgasdecozinha.com.br (sem www), num único redirecionamento
+  RewriteCond %{HTTPS} off [OR]
+  RewriteCond %{HTTP_HOST} ^www\. [NC]
+  RewriteRule ^(.*)$ https://diskgasdecozinha.com.br/$1 [L,R=301]
 
-  # For React SPA Support
+  # Suporte a SPA apenas para as rotas que o build realmente gera (prerender cobre o resto);
+  # URL que não existe de verdade cai no 404 real abaixo, em vez de voltar 200 com a Home
   RewriteBase /
   RewriteRule ^index\.html$ - [L]
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteCond %{REQUEST_FILENAME} !-l
-  RewriteRule . /index.html [L]
 </IfModule>
+
+ErrorDocument 404 /404.html
 
 # Security Headers
 <IfModule mod_headers.c>

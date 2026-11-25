@@ -36,7 +36,14 @@ export default defineConfig({
       hostname: 'https://diskgasdecozinha.com.br',
       dynamicRoutes: routes,
       changefreq: 'weekly',
-      priority: 0.8
+      priority: 0.8,
+      robots: [
+        {
+          userAgent: '*',
+          allow: '/',
+          disallow: ['/admin/', '/.git/', '/.github/', '/src/', '/node_modules/']
+        }
+      ]
     })
   ],
   resolve: {
