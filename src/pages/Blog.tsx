@@ -100,7 +100,7 @@ export default function Blog() {
             </div>
 
             <div>
-              <h4 className="font-black text-white mb-8 uppercase tracking-widest text-sm border-l-4 border-nacional-red pl-4">Onde Estamos</h4>
+              <h3 className="font-black text-white mb-8 uppercase tracking-widest text-sm border-l-4 border-nacional-red pl-4">Onde Estamos</h3>
               <ul className="space-y-6">
                 <li className="flex gap-4 group cursor-pointer">
                   <a 
@@ -127,7 +127,7 @@ export default function Blog() {
             </div>
 
             <div>
-              <h4 className="font-black text-white mb-8 uppercase tracking-widest text-sm border-l-4 border-nacional-red pl-4">Atendimento</h4>
+              <h3 className="font-black text-white mb-8 uppercase tracking-widest text-sm border-l-4 border-nacional-red pl-4">Atendimento</h3>
               <ul className="space-y-4">
                 <li className="bg-white/5 p-4 rounded-2xl border border-white/10 flex justify-between items-center">
                   <span className="text-white/60 font-bold uppercase text-xs tracking-widest">Seg — Sáb</span>

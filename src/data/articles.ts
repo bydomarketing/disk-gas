@@ -484,7 +484,7 @@ export const articles: Article[] = [
     category: 'Segurança',
     excerpt: 'Descubra qual o melhor lugar para instalar seu botijão e os prazos de validade que você deve observar.',
     image: 'https://res.cloudinary.com/dplhygs4v/image/upload/v1773769617/gas_de_cozinha_ribeirao_pires5_opncma.svg',
-    seoTitle: 'Onde Instalar seu Botijão? | Nac. Gás',
+    seoTitle: 'Onde Instalar o Botijão de Gás em Ribeirão Pires?',
     seoDescription: 'Guia completo de onde instalar o botijão de gás de cozinha. Local correto, validade da mangueira e dicas de segurança.',
     content: [
       {
@@ -570,7 +570,7 @@ export const articles: Article[] = [
     category: 'Economia',
     excerpt: 'Aprenda uma receita deliciosa que fica pronta em 5 minutos e ajuda a reduzir o consumo de gás.',
     image: 'https://res.cloudinary.com/dixrsdfku/image/upload/v1779127376/e9e7016a-b7dc-4bbb-91ca-1b993a0d7a34_m6cz2q.png',
-    seoTitle: 'Receita Macarrão de Pressão | Nac. Gás',
+    seoTitle: 'Receita de Macarrão de Pressão para Economizar Gás',
     seoDescription: 'Receita rápida de macarrão na panela de pressão para economizar gás. Pronta em 5 minutos, ideal para famílias.',
     content: [
       {
@@ -725,7 +725,7 @@ export const articles: Article[] = [
     category: 'Serviços',
     excerpt: 'Procura água mineral e gás de cozinha em Ribeirão Pires? Encontre tudo em um só lugar com entrega rápida e segura.',
     image: 'https://res.cloudinary.com/dixrsdfku/image/upload/v1779125102/combo_pn8lye.svg',
-    seoTitle: 'Água e Gás em Ribeirão Pires | Nac. Gás',
+    seoTitle: 'Água Mineral e Gás de Cozinha em Ribeirão Pires',
     seoDescription: 'Água mineral e gás de cozinha com entrega rápida em Ribeirão Pires. Tudo em um só lugar, atendimento diário.',
     content: [
       {

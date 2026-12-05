@@ -199,7 +199,7 @@ export default function GasDeCozinhaMaua() {
                     {item.step}
                   </div>
                   <div>
-                    <h4 className="font-bold text-lg text-slate-900 mb-1">{item.title}</h4>
+                    <h3 className="font-bold text-lg text-slate-900 mb-1">{item.title}</h3>
                     <p className="text-slate-500 leading-relaxed">{item.desc}</p>
                   </div>
                 </motion.div>

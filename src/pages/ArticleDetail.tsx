@@ -127,9 +127,9 @@ export default function ArticleDetail() {
                   return (
                     <div key={index} className="my-10 p-8 md:p-10 bg-blue-50/50 rounded-[2rem] border-l-8 border-nacional-blue relative overflow-hidden">
                       <div className="absolute top-0 right-0 w-32 h-32 bg-nacional-blue/5 rounded-full -mr-16 -mt-16 blur-2xl"></div>
-                      <h4 className="text-xl md:text-2xl font-black text-nacional-blue uppercase tracking-tight mb-4 relative z-10">
+                      <h3 className="text-xl md:text-2xl font-black text-nacional-blue uppercase tracking-tight mb-4 relative z-10">
                         {block.title}
-                      </h4>
+                      </h3>
                       <div className="text-slate-700 font-bold leading-relaxed relative z-10 italic">
                         {block.value.split('\n').map((line, i) => {
                           if (line.trim().startsWith('•')) {
@@ -206,7 +206,7 @@ export default function ArticleDetail() {
               </p>
             </div>
             <div>
-              <h4 className="font-black text-white mb-6 uppercase tracking-widest text-sm border-l-4 border-nacional-red pl-4">Contato</h4>
+              <h3 className="font-black text-white mb-6 uppercase tracking-widest text-sm border-l-4 border-nacional-red pl-4">Contato</h3>
               <ul className="space-y-4">
                 <li>
                   <a href={WHATSAPP_LINK} className="flex items-center gap-3 text-white/80 hover:text-white transition-colors">
@@ -223,7 +223,7 @@ export default function ArticleDetail() {
               </ul>
             </div>
             <div>
-              <h4 className="font-black text-white mb-6 uppercase tracking-widest text-sm border-l-4 border-nacional-red pl-4">Redes Sociais</h4>
+              <h3 className="font-black text-white mb-6 uppercase tracking-widest text-sm border-l-4 border-nacional-red pl-4">Redes Sociais</h3>
               <div className="flex gap-4">
                 <a href={FACEBOOK_LINK} target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-white/20 transition-colors">
                   <Facebook className="w-4 h-4" />
