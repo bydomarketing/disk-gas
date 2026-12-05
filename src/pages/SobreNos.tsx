@@ -6,6 +6,7 @@ import {
 } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
+import { Helmet } from 'react-helmet-async';
 
 const WHATSAPP_RP = "https://wa.me/5511950760161?text=Olá! Gostaria de pedir um gás de cozinha.";
 const WHATSAPP_MAUA = "https://wa.me/5511933780522?text=Olá! Gostaria de pedir um gás de cozinha.";
@@ -26,6 +27,9 @@ export default function SobreNos() {
         description="Conheça a história da Nacional Gás em Ribeirão Pires. Mais de 10 anos entregando gás de cozinha com segurança, confiança e agilidade."
         canonical="/sobre-nos"
       />
+      <Helmet>
+        <script type="application/ld+json">{`{"@context":"https://schema.org","@graph":[{"@type":"LocalBusiness","name":"Nacional Gás Ribeirão Pires","description":"Revenda autorizada Nacional Gás em Ribeirão Pires. Entrega de gás de cozinha e água mineral.","url":"https://diskgasdecozinha.com.br/sobre-nos","telephone":"+5511950760161","address":{"@type":"PostalAddress","streetAddress":"R. Prof. Antônio Nunes, 484","addressLocality":"Ribeirão Pires","addressRegion":"SP","postalCode":"09430-380","addressCountry":"BR"},"geo":{"@type":"GeoCoordinates","latitude":-23.6912293,"longitude":-46.3887274}},{"@type":"LocalBusiness","name":"Nacional Gás Mauá","description":"Revenda autorizada Nacional Gás atendendo Mauá. Entrega de gás de cozinha e água mineral.","url":"https://diskgasdecozinha.com.br/gas-de-cozinha-maua","telephone":"+5511933780522","address":{"@type":"PostalAddress","streetAddress":"Av. Barão de Mauá, 4362","addressLocality":"Mauá","addressRegion":"SP","postalCode":"09370-901","addressCountry":"BR"}}]}`}</script>
+      </Helmet>
 
       {/* HERO */}
       <section className="bg-nacional-red py-20 md:py-32 text-white overflow-hidden relative">

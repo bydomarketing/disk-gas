@@ -46,7 +46,7 @@ const GoogleReviewCard = ({ name, text, stars = 5, time = "há 2 dias" }: { name
         </div>
       </div>
       <div className="w-6 h-6 bg-slate-50 rounded-full flex items-center justify-center">
-        <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg" alt="Google" className="w-3 h-3" />
+        <img src="https://upload.wikimedia.org/wikipedia/commons/c/c1/Google_Logo.svg" alt="Google" className="w-3 h-3" />
       </div>
     </div>
     <p className="text-sm text-slate-600 font-medium leading-relaxed line-clamp-4 italic">
@@ -461,8 +461,8 @@ export default function Home() {
             >
               <div className="relative">
                 <img 
-                  src="https://res.cloudinary.com/dplhygs4v/image/upload/v1773837259/combo_vndmn1.svg"
-                  alt="Solução Completa Gás e Água"
+                  src="https://res.cloudinary.com/dplhygs4v/image/upload/v1773787433/2_r62cec.svg" 
+                  alt="Solução Completa Gás e Água" 
                   className="rounded-[3rem] shadow-2xl w-full h-auto"
                   referrerPolicy="no-referrer"
                 />

@@ -52,7 +52,7 @@ export default function GasDeCozinhaMaua() {
     <div className="min-h-screen bg-white pt-24">
       <SEO 
         title="Gás de Cozinha em Mauá com Entrega Rápida – Nacional Gás" 
-        description="Peça gás de cozinha em Mauá com entrega rápida. Revenda autorizada Nacional Gás com loja em Ribeirão Pires atendendo toda Mauá. WhatsApp exclusivo (11) 93378-0522."
+        description="Peça gás de cozinha em Mauá com entrega rápida. Revenda autorizada Nacional Gás, atendimento exclusivo para toda Mauá pelo WhatsApp."
         canonical="/gas-de-cozinha-maua"
       />
       <Helmet>

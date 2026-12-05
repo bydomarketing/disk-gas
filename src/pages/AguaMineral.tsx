@@ -3,6 +3,7 @@ import { motion, AnimatePresence } from 'motion/react';
 import { Droplets, CheckCircle2, MessageCircle, ChevronDown, MapPin } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO';
+import { Helmet } from 'react-helmet-async';
 
 const WHATSAPP_LINK = "https://wa.me/5511950760161?text=Olá! Gostaria de pedir água mineral.";
 const WHATSAPP_MAUA = "https://wa.me/5511933780522?text=Olá! Gostaria de pedir água mineral.";
@@ -44,7 +45,10 @@ export default function AguaMineral() {
         description="Compre água mineral de 20 litros das melhores marcas em Ribeirão Pires. Higiene garantida e entrega rápida. Peça agora!"
         canonical="/agua-mineral-ribeirao-pires"
       />
-      
+      <Helmet>
+        <script type="application/ld+json">{`{"@context":"https://schema.org","@type":"Service","serviceType":"Entrega de água mineral","provider":{"@type":"Organization","name":"Nacional Gás","telephone":"+5511950760161"},"areaServed":[{"@type":"City","name":"Ribeirão Pires"},{"@type":"City","name":"Mauá"}],"description":"Entrega de água mineral de 20 litros em Ribeirão Pires e Mauá, com pedido pelo WhatsApp."}`}</script>
+      </Helmet>
+
       <section className="bg-gradient-to-br from-blue-50 to-white overflow-hidden relative py-20 md:py-32">
         <div className="absolute top-0 right-0 w-64 h-64 bg-blue-400/10 rounded-full blur-3xl -mr-32 -mt-32"></div>
         <div className="max-w-6xl mx-auto px-4">
