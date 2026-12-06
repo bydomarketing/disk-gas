@@ -50,13 +50,13 @@ const FAQItem = ({ question, answer }: { question: string, answer: string }) => 
 export default function GasDeCozinha() {
   return (
     <div className="min-h-screen bg-white pt-24">
-      <SEO 
-        title="Entrega de Gás em Ribeirão Pires | Nacional Gás" 
-        description="Entrega de gás em Ribeirão Pires com atendimento todos os dias. Peça seu gás pelo WhatsApp com a revenda Nacional Gás e receba em casa."
+      <SEO
+        title="Como Funciona a Entrega de Gás em Ribeirão Pires | Nacional Gás"
+        description="Veja como funciona o pedido de gás de cozinha em Ribeirão Pires, o prazo de entrega e os bairros atendidos pela Nacional Gás, revenda autorizada da cidade."
         canonical="/gas-de-cozinha-ribeirao-pires"
       />
       <Helmet>
-        <script type="application/ld+json">{`{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quanto tempo demora a entrega de gás em Ribeirão Pires?","acceptedAnswer":{"@type":"Answer","text":"A entrega é realizada com agilidade após a confirmação do pedido, dependendo da localidade em Ribeirão Pires."}},{"@type":"Question","name":"A Nacional Gás é revenda autorizada?","acceptedAnswer":{"@type":"Answer","text":"Sim. Somos revenda autorizada Nacional Gás em Ribeirão Pires, garantindo produto original, peso correto e botijões certificados."}},{"@type":"Question","name":"Quais formas de pagamento são aceitas?","acceptedAnswer":{"@type":"Answer","text":"Aceitamos Pix, cartão de crédito e débito, e dinheiro. A pagamento é feito no momento da entrega."}},{"@type":"Question","name":"Vocês entregam água mineral junto com o gás?","acceptedAnswer":{"@type":"Answer","text":"Sim! Entregamos água mineral de 20 litros e você pode pedir junto com o seu gás de cozinha pelo WhatsApp."}},{"@type":"Question","name":"Como pedir gás pelo WhatsApp?","acceptedAnswer":{"@type":"Answer","text":"Basta clicar no botão de WhatsApp, enviar seu endereço e a quantidade desejada. Confirmamos seu pedido pelo WhatsApp e seguimos com a entrega."}}]}`}</script>
+        <script type="application/ld+json">{`{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quanto tempo demora a entrega de gás em Ribeirão Pires?","acceptedAnswer":{"@type":"Answer","text":"A entrega é realizada com agilidade após a confirmação do pedido, dependendo da localidade em Ribeirão Pires."}},{"@type":"Question","name":"A Nacional Gás é revenda autorizada?","acceptedAnswer":{"@type":"Answer","text":"Sim. Somos revenda autorizada Nacional Gás em Ribeirão Pires, garantindo produto original, peso correto e botijões certificados."}},{"@type":"Question","name":"Quais formas de pagamento são aceitas?","acceptedAnswer":{"@type":"Answer","text":"Aceitamos Pix, cartão de crédito e débito, e dinheiro. A pagamento é feito no momento da entrega."}},{"@type":"Question","name":"Vocês entregam água mineral junto com o gás?","acceptedAnswer":{"@type":"Answer","text":"Sim! Entregamos água mineral de 20 litros e você pode pedir junto com o seu gás de cozinha pelo WhatsApp."}},{"@type":"Question","name":"Como pedir gás pelo WhatsApp?","acceptedAnswer":{"@type":"Answer","text":"Basta clicar no botão de WhatsApp, enviar seu endereço e a quantidade desejada. Confirmamos seu pedido pelo WhatsApp e seguimos com a entrega."}},{"@type":"Question","name":"Atendem em quais bairros de Ribeirão Pires?","acceptedAnswer":{"@type":"Answer","text":"Atendemos todo o município de Ribeirão Pires, incluindo a região central, a região norte e leste perto da represa, a região sul e o distrito de Jardim Santa Luzia, e o distrito de Ouro Fino Paulista."}}]}`}</script>
       </Helmet>
 
       {/* HERO */}
@@ -85,11 +85,11 @@ export default function GasDeCozinha() {
               className="text-left"
             >
               <h1 className="text-4xl md:text-6xl font-black mb-8 uppercase tracking-tighter leading-none">
-                Entrega de Gás<br/>
-                <span className="text-white text-2xl md:text-4xl block mt-4">em Ribeirão Pires</span>
+                Como Funciona a Entrega<br/>
+                <span className="text-white text-2xl md:text-4xl block mt-4">de gás em Ribeirão Pires</span>
               </h1>
               <p className="text-xl font-bold mb-10 opacity-90 leading-tight">
-                Somos revenda autorizada Nacional Gás em Ribeirão Pires. Entrega rápida, atendimento humanizado e botijões com peso e segurança garantidos. Peça agora pelo WhatsApp e receba com entrega rápida.
+                Veja o passo a passo de como pedir, quanto tempo leva a entrega e quais bairros de Ribeirão Pires a Nacional Gás atende, direto pelo WhatsApp e com peso e segurança garantidos.
               </p>
               <a 
                 href={WHATSAPP_LINK}
@@ -102,50 +102,6 @@ export default function GasDeCozinha() {
           </div>
         </div>
       </section>
-
-      {/* BENEFÍCIOS */}
-      <Section className="bg-slate-50">
-        <div className="text-center mb-16">
-          <motion.span 
-            initial={{ opacity: 0 }}
-            whileInView={{ opacity: 1 }}
-            className="text-nacional-red font-black uppercase tracking-[0.3em] text-sm mb-4 block"
-          >
-            Por que escolher a gente
-          </motion.span>
-          <motion.h2 
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            className="text-4xl md:text-5xl font-black text-nacional-blue uppercase tracking-tighter leading-none"
-          >
-            VANTAGENS DE PEDIR <span className="text-nacional-red">PELA NACIONAL GÁS</span>
-          </motion.h2>
-        </div>
-
-        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-          {[
-            { icon: <Zap className="text-nacional-red" />, title: "Entrega rápida", desc: "Seu gás chega com entrega rápida. Conhecemos cada rua de Ribeirão Pires para entregar com agilidade." },
-            { icon: <ShieldCheck className="text-nacional-blue" />, title: "Revenda autorizada", desc: "Somos revenda oficial Nacional Gás. Produto original, procedência garantida e botijões que seguem rigorosos padrões de qualidade." },
-            { icon: <CheckCircle2 className="text-green-500" />, title: "Peso e segurança garantidos", desc: "Cada botijão passa por conferência de peso e revisão antes de chegar até você. Zero surpresas." },
-            { icon: <Headset className="text-nacional-red" />, title: "Atendimento pelo WhatsApp", desc: "Fale diretamente com nossa equipe. Sem robôs, sem filas. Atendimento humano, rápido e eficiente." }
-          ].map((card, i) => (
-            <motion.div
-              key={i}
-              initial={{ opacity: 0, y: 30 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              transition={{ delay: i * 0.1 }}
-              whileHover={{ y: -8 }}
-              className="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center text-center"
-            >
-              <div className="w-14 h-14 bg-slate-50 rounded-2xl flex items-center justify-center mb-5">
-                {React.cloneElement(card.icon as React.ReactElement, { className: "w-7 h-7" })}
-              </div>
-              <h3 className="font-bold text-lg mb-3 text-slate-900">{card.title}</h3>
-              <p className="text-slate-500 text-sm leading-relaxed">{card.desc}</p>
-            </motion.div>
-          ))}
-        </div>
-      </Section>
 
       {/* COMO FUNCIONA */}
       <Section className="bg-white">
@@ -209,6 +165,50 @@ export default function GasDeCozinha() {
         </div>
       </Section>
 
+      {/* BENEFÍCIOS */}
+      <Section className="bg-slate-50">
+        <div className="text-center mb-16">
+          <motion.span
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
+            className="text-nacional-red font-black uppercase tracking-[0.3em] text-sm mb-4 block"
+          >
+            Por que escolher a gente
+          </motion.span>
+          <motion.h2
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            className="text-4xl md:text-5xl font-black text-nacional-blue uppercase tracking-tighter leading-none"
+          >
+            VANTAGENS DE PEDIR <span className="text-nacional-red">PELA NACIONAL GÁS</span>
+          </motion.h2>
+        </div>
+
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {[
+            { icon: <Zap className="text-nacional-red" />, title: "Entrega rápida", desc: "Seu gás chega com entrega rápida. Conhecemos cada rua de Ribeirão Pires para entregar com agilidade." },
+            { icon: <ShieldCheck className="text-nacional-blue" />, title: "Revenda autorizada", desc: "Somos revenda oficial Nacional Gás. Produto original, procedência garantida e botijões que seguem rigorosos padrões de qualidade." },
+            { icon: <CheckCircle2 className="text-green-500" />, title: "Peso e segurança garantidos", desc: "Cada botijão passa por conferência de peso e revisão antes de chegar até você. Zero surpresas." },
+            { icon: <Headset className="text-nacional-red" />, title: "Atendimento pelo WhatsApp", desc: "Fale diretamente com nossa equipe. Sem robôs, sem filas. Atendimento humano, rápido e eficiente." }
+          ].map((card, i) => (
+            <motion.div
+              key={i}
+              initial={{ opacity: 0, y: 30 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ delay: i * 0.1 }}
+              whileHover={{ y: -8 }}
+              className="bg-white p-6 rounded-2xl shadow-sm border border-slate-100 flex flex-col items-center text-center"
+            >
+              <div className="w-14 h-14 bg-slate-50 rounded-2xl flex items-center justify-center mb-5">
+                {React.cloneElement(card.icon as React.ReactElement, { className: "w-7 h-7" })}
+              </div>
+              <h3 className="font-bold text-lg mb-3 text-slate-900">{card.title}</h3>
+              <p className="text-slate-500 text-sm leading-relaxed">{card.desc}</p>
+            </motion.div>
+          ))}
+        </div>
+      </Section>
+
       {/* ATENDIMENTO EM RIBEIRÃO PIRES */}
       <Section className="bg-slate-50">
         <div className="grid md:grid-cols-2 gap-16 items-center">
@@ -235,7 +235,7 @@ export default function GasDeCozinha() {
               className="space-y-4 text-lg text-slate-600 font-medium leading-relaxed"
             >
               <p>
-                A Nacional Gás atende todos os bairros de Ribeirão Pires com entrega direta e sem intermediários. Seja na Santa Luzia, Jardim São Paulo, Vila Elizabeth, Parque das Nações ou qualquer outro bairro, nosso compromisso é levar o gás até a sua casa com agilidade.
+                A Nacional Gás atende todo o município de Ribeirão Pires com entrega direta e sem intermediários, da região central aos distritos de Jardim Santa Luzia e Ouro Fino Paulista, e nosso compromisso é levar o gás até a sua casa com agilidade, não importa o bairro.
               </p>
               <p>
                 Conhecemos as ruas, os atalhos e os horários de maior movimento da cidade. Isso nos permite planejar a rota mais eficiente e garantir que seu pedido chegue rápido — sem atrasos, sem complicação.
@@ -278,6 +278,62 @@ export default function GasDeCozinha() {
               <p className="text-sm uppercase tracking-widest">Todos os bairros</p>
             </div>
           </motion.div>
+        </div>
+      </Section>
+
+      {/* BAIRROS ATENDIDOS */}
+      <Section className="bg-white">
+        <div className="text-center mb-14">
+          <motion.span
+            initial={{ opacity: 0 }}
+            whileInView={{ opacity: 1 }}
+            className="text-nacional-red font-black uppercase tracking-[0.3em] text-sm mb-4 block"
+          >
+            Lista completa
+          </motion.span>
+          <motion.h2
+            initial={{ opacity: 0, y: 20 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            className="text-4xl md:text-5xl font-black text-nacional-blue uppercase tracking-tighter leading-none mb-6"
+          >
+            BAIRROS <span className="text-nacional-red">ATENDIDOS EM RIBEIRÃO PIRES</span>
+          </motion.h2>
+          <p className="text-lg text-slate-500 font-medium max-w-2xl mx-auto">
+            Separamos por região todos os bairros, vilas, jardins e distritos de Ribeirão Pires onde a Nacional Gás entrega.
+          </p>
+        </div>
+
+        <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {[
+            {
+              title: "Centro e proximidades",
+              bairros: "Centro, Centro Alto, Colônia, Pastoril, Santana, São Caetaninho, Vila Aparecida, Vila Belmiro, Vila Cleide, Vila Maria, Vila Prisco, Jardim Boa Sorte, Jardim Colonial, Jardim Dois Melros, Jardim Esperança, Jardim Itacolomy, Jardim Panorama, Planalto Bela Vista, Bosque Santana, Estância das Rosas, Estância Paulista"
+            },
+            {
+              title: "Região norte, leste e represa",
+              bairros: "Aliança, Parque Aliança, Bocaina, Guapituba, Vila Suely, Jardim do Mirante, Recanto Alegre, Suíssa, Vila Nova Suíssa Santista, Vila Rosal, Vila Tavolaro, Núcleo Colonial, Roncon, Jardim Luso, Vila Nova, Jardim Ribeirão Pires, Ponte Seca, Jardim Valentina, Parque do Governador, Vila Marquesa de Santos, Represa, Balneário Palmira, Barro Branco, Jardim Capistrano, Jardim Centenário, Vila Santo Antônio"
+            },
+            {
+              title: "Região sul e Jardim Santa Luzia",
+              bairros: "Santa Luzia, Jardim Santa Luzia, Jardim Boa Vista, Jardim Petrópolis, Jardim Santa Rosa, Parque das Fontes, Vila Industrial, Pilar Velho, Quarta Divisão, Tanque Caio, Tecelão, Chácara Paraíso, Sete Cruzes"
+            },
+            {
+              title: "Distrito de Ouro Fino Paulista",
+              bairros: "Centro de Ouro Fino Paulista, Vila Ouro Fino, Itrapoá, Sítio Itrapoá, Jardim Nossa Senhora de Fátima, Jardim Novo Ouro Fino, Jardim Rancho Alegre, Estância São Jorge, Pouso Alegre, Vila Pereira Barreto, Km 4, Casa Vermelha, Jardim Aprazível, Somma, Estância Alto da Serra, Sítio Santa Helena, Área Rural de Ribeirão Pires"
+            }
+          ].map((regiao, i) => (
+            <motion.div
+              key={i}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              transition={{ delay: i * 0.08 }}
+              viewport={{ once: true }}
+              className="bg-slate-50 rounded-2xl p-6 border border-slate-100"
+            >
+              <h3 className="font-black text-nacional-blue uppercase text-sm mb-3 tracking-tight">{regiao.title}</h3>
+              <p className="text-slate-500 text-sm leading-relaxed">{regiao.bairros}</p>
+            </motion.div>
+          ))}
         </div>
       </Section>
 
@@ -399,9 +455,9 @@ export default function GasDeCozinha() {
                 question="Como pedir gás pelo WhatsApp?" 
                 answer="É muito simples: clique no botão de WhatsApp nesta página, envie sua mensagem informando o endereço, a quantidade de botijões e se deseja água mineral. Confirmamos seu pedido pelo WhatsApp e seguimos com a entrega." 
               />
-              <FAQItem 
-                question="Atendem em quais bairros de Ribeirão Pires?" 
-                answer="Atendemos todos os bairros de Ribeirão Pires: Santa Luzia, Jardim São Paulo, Vila Elizabeth, Parque das Nações, Centro, Vila Industrial, Jardim Presidente Dutra, entre outros. Se é em Ribeirão Pires, nós entregamos." 
+              <FAQItem
+                question="Atendem em quais bairros de Ribeirão Pires?"
+                answer="Atendemos todo o município de Ribeirão Pires, do Centro aos distritos de Jardim Santa Luzia e Ouro Fino Paulista. Confira a lista completa de bairros atendidos mais acima nesta página, por região da cidade."
               />
               <FAQItem 
                 question="O gás que vocês entregam é seguro?" 
